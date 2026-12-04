@@ -1,4 +1,4 @@
-# Han1meViewer
+#Han1meViewer
 
 ![Han1meViewer](https://socialify.git.ci/YenalyLiew/Han1meViewer/image?description=1&font=KoHo&forks=1&issues=1&language=1&logo=https%3A%2F%2Fgithub.com%2FYenalyLiew%2FHan1meViewer%2Fblob%2Fmaster%2Ficon%2Ficon_han1me_viewer-rurires.png%3Fraw%3Dtrue&name=1&owner=1&pattern=Plus&pulls=1&stargazers=1&theme=Dark)
 
@@ -8,13 +8,13 @@
 
 本项目仅用于学习和交流代码，不可闭源。
 
-An **unofficial** [Hanime1](https://hanime1.me/) Application for Android.
+一个**非官方的** [Hanime1](https://hanime1.me/)Android应用程序。
 
-To use this application, your Android version must be **7.0 or higher**.
+若要使用此应用程序，您的Android版本必须是**7.0或更高版本**.
 
-This project is intended solely for purposes of learning codes.
+本项目仅用于学习代码。
 
-![download times](https://img.shields.io/github/downloads/YenalyLiew/Han1meViewer/total)
+![下载次数](https://img.shields.io/github/downloads/YenalyLiew/Han1meViewer/total)
 
 ## Star History
 
